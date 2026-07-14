@@ -9,11 +9,7 @@
 </head>
 <body>
 
-@foreach ($users as $user )
-    {{  $user->id .' '. $user->name  }}  <br>
-@endforeach
 
-{{-- {{ $users->links('pagination::bootstrap-5') }} --}}
     
 </body>
 </html>
